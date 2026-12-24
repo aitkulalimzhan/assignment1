@@ -38,6 +38,7 @@ public class Product {
         this.price = price;
         this.id = idGenerator++;
     }
+    @Override
     public String toString(){
         return "ID: " + id +", Name: " + name + ", Category: " + category +", Price: " + price;
     }
